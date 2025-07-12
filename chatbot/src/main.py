@@ -9,6 +9,8 @@ from chatbot import initialize_chatbot_agent
 from models import ChatMessage, ChatRequest, ChatResponse, HistoryResponse
 
 
+import utils.transport
+import utils.session
 logging.basicConfig(level=logging.INFO,format='%(asctime)s - %(name)s - %(levelname)s - %(message)s', handlers=[logging.StreamHandler()])
 logger = logging.getLogger(__name__)
 
